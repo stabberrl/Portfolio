@@ -1,0 +1,3 @@
+This script monitors a specified product URL to track real-time price changes for online retail listings.
+It solves the hassle of manually checking product pages repeatedly to catch price drops that meet a user-defined target value.
+Users receive automated alerts when the product price falls to or below their specified threshold, eliminating the need for constant manual monitoring.

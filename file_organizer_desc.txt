@@ -1,0 +1,3 @@
+This script automatically organizes files within a specified folder by categorizing them into subfolders based on file type.
+It solves the problem of cluttered directories where mixed file types make it difficult to locate specific documents, media, or code files.
+The tool reduces manual filing effort and ensures consistent, structured file system organization with minimal user input.

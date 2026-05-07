@@ -1,0 +1,3 @@
+This script pair demonstrates how to identify and resolve three of the most common Python programming bugs with clear, step-by-step explanations.
+It solves the challenge developers face when debugging frequent errors like syntax mistakes, type mismatches, and logical flaws without clear guidance.
+The demo contrasts buggy code with corrected implementations to help users quickly recognize, diagnose, and fix similar issues in their own Python projects.

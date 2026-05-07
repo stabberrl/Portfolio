@@ -1,0 +1,3 @@
+This script cleans unstructured or messy CSV files by standardizing and correcting common data quality issues.
+It solves the problem of flawed CSV datasets that include duplicate rows, leading/trailing whitespace, and empty cells that disrupt data analysis.
+The tool automatically removes duplicates, trims whitespace from all fields, and fills empty cells with configurable default values to produce analysis-ready data.
